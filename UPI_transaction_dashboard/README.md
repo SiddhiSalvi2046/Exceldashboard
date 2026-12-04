@@ -1,1 +1,1 @@
-
+The UPI Transaction Analysis Dashboard is an Excel-based data analytics project designed to analyze UPI transaction data and present key insights through interactive visualizations. The dashboard provides an overview of transaction performance, payment statuses, merchant categories, and state-wise transaction trends using Pivot Tables, Pivot Charts, and Slicers.
